@@ -55,8 +55,12 @@ For most adults, BMI gives a good estimate of their weight-related health risks.
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+ 1.In order to improve this application we can do a drop-down list so we can have more options when you pick up the units that we need to convert.
+
+2. another improvement is that we can create validations rules where we can put the limitations therefore the application will be more accurate when converting the units 
+
+3. you can app-accessibility feature in the web and mobile version, therefore, people who have difficulties can enter their unit and covert it this will allow the app to be more flexible for every people.
+
+4. we could add code security restriction therefore cant modified the code that we have put on the application.
+
+5. we could add a privacy policy this is important for ownership a project and it can take legal actions.
