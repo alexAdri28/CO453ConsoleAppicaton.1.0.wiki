@@ -33,8 +33,8 @@ The Application should:
 ![App01 Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20VS%20Class%20Diagram.jpg)
 This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
 
-## Console Testing: Screen Shots (16 Marks)
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
+## Console Testing: ScreenShots (16 Marks)
+![Screen Shot](https://github.com/alexAdri28/CO453ConsoleAppicaton.1.0/blob/master/ConsoleAppProject/Images/App01%20terminal.png)
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/alexAdri28/CO453ConsoleAppicaton.1.0/blob/master/ConsoleAppProject/Images/test%20app%2001%20sc.png)
 
@@ -67,8 +67,8 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 03 | Invalid number | choice = "miles" | Error Message | error message was display | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation  
+1. In order to improve this application we can do a drop-down list so we can have more options when you pick up the units that we need to convert.
+2. another improvement is that we can create validations rules where we can put the limitations therefore the application will be more accurate when converting the units 
+3. you can app-accessibility feature in the web and mobile version, therefore, people who have difficulties can enter their unit and covert it this will allow the app to be more flexible for every people.
+4. we could add code security restriction therefore cant modified the code that we have put on the application.
+5. we could add a privacy policy  this is important for ownership a project and it can take legal actions.
