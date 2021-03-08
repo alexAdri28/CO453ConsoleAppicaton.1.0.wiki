@@ -36,24 +36,13 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Console Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
 ## Unit Testing (24 Marks)
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![Unit Testing](https://github.com/alexAdri28/CO453ConsoleAppicaton.1.0/blob/master/ConsoleAppProject/Images/test%20app%2001%20sc.png)
 
 *This screenshot needs replacing by the students own unit testing*
 ## Web App ScreenShots (16 Marks)
 *A screenshot of the Web App version of the distance converter should be placed here*
 ## Testing: Black Box (30 Marks)
 
-
-
-## Console Testing: ScreenShots (16 Marks)
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
-## Unit Testing (24 Marks)
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
-
-*This screenshot needs replacing by the students own unit testing*
-## Web App ScreenShots (16 Marks)
-*A screenshot of the Web App version of the distance converter should be placed here*
-## Testing: Black Box (30 Marks)
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
