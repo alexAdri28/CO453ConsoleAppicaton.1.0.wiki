@@ -55,7 +55,8 @@ For most adults, BMI gives a good estimate of their weight-related health risks.
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
- 1.In order to improve this application we can do a drop-down list so we can have more options when you pick up the units that we need to convert.
+  
+1.In order to improve this application we can do a drop-down list so we can have more options when you pick up the units that we need to convert.
 
 2. another improvement is that we can create validations rules where we can put the limitations therefore the application will be more accurate when converting the units 
 
