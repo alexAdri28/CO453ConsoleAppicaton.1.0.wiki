@@ -25,7 +25,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *to be inserted by the student*
 ## Testing
 ### Example ScreenShots (36 Marks)
-*Screenshots to be inserted by the student should include examples of each of the features and the student's name*
+*Screenshots to be inserted by the student should include examples of each of the features and the student's name
+ 
 ### Results of Unit Testing (44 Marks)
 *Unit testing screenshot to be inserted by the student*
 ## Evaluation (20 Marks)
