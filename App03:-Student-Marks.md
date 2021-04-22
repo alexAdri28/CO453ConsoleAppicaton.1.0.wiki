@@ -24,14 +24,14 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Class Diagram (16 Marks)
 *to be inserted by the student*
 ## Testing
-### Example Screen Shots (36 Marks)
-*Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
+### Example ScreenShots (36 Marks)
+*Screenshots to be inserted by the student should include examples of each of the features and the student's name*
 ### Results of Unit Testing (44 Marks)
-*Unit testing screen shot to be inserted by the student*
+*Unit testing screenshot to be inserted by the student*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. One of the improvements that can be made is  by adding  the description to students, and also to have the option to remove and add new students 
+2. Another improvement is that can make input grades for all students at once for testing purpose.
+3. another improvement that can be done is they can specify the colour depending on the grade that each student gets. 
+4. You can include data validation therefore they can make sure accurate data is put for each student. 
+5. it can include a drop-down box that will be easier to select the student and it will fewer options to make a mistake.
