@@ -62,8 +62,7 @@ The majority of the marks > 70% are for a simple working game.
 ![Game Done](https://github.com/alexAdri28/CO453ConsoleAppicaton.1.0/blob/master/ConsoleAppProject/full%20game%20working.png)
 *At least 4 screenshots Game start, middle and ending (win and lose)*
 ## Game Walkthrough (46 Marks awarded in Testing)
-*A live demonstration or video of winning the game*
-![Testing video](https://www.youtube.com/watch?v=ohuzF0b5iqI)
+[Testing video](https://www.youtube.com/watch?v=ohuzF0b5iqI)
 *An live demonstration or video example of losing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
